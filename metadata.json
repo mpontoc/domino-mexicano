@@ -1,0 +1,7 @@
+{
+  "name": "Dominó Mexicano",
+  "description": "Uma aplicação premium para contagem de pontos no jogo Dominó Mexicano com análise em tempo real, histórico de rodadas e dicas de jogo com IA.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

@@ -1,0 +1,18 @@
+
+{
+  "name": "Dominó Mexicano",
+  "short_name": "Dominó",
+  "description": "Contador inteligente para Dominó Mexicano",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3655/3655610.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
